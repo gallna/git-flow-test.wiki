@@ -1,5 +1,5 @@
 ### Deployment
-  - [Jenkins overview](./deployment)
-  - [Deployments overview](./deployment)
+  - [Jenkins overview](./deployments)
+  - [Deployments overview](./deployments.md)
   - [Web deployment](./ci/deployment)
   - [Service deployment](./ci/deployment)
