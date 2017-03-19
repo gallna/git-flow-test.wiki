@@ -1,2 +1,2 @@
 blal
-[d](./deployments)
+[d](./ci/deployments)
